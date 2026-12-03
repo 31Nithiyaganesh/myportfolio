@@ -1,0 +1,9 @@
+{
+  "name": "portfolio2",
+  "version": "1.0.0",
+  "description": "Simple portfolio website for Nithiyaganesh S",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
